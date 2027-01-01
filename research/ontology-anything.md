@@ -2,7 +2,7 @@
 
 작성: 2027-01-01 (KST). 대상: Threads 글(luvelytomie, https://www.threads.com/share/LLqchnl1T)에서 소개한 "Ontology Anything"과, 그 검증 방식을 engram-ontology에 반영할 수 있는지.
 
-조사 방법: iMac에서 Perplexity 4개를 동시에 돌렸다(병렬 리서치). 주제는 (a) Ontology Anything 저장소, (b) 근거 기반 추출과 출처 표준, (c) 에이전트 기억 시스템의 출처 기록, (d) SHACL로 근거를 요구하는 설계. 4개 모두 결과를 냈다. Perplexity가 인용한 내용은 원본 저장소와 표준 문서를 직접 열어 대조했다. 원본 사본은 `별도 아카이브`에 있다.
+조사 방법: Perplexity 병렬 리서치 4건을 동시에 실행했다. 주제는 (a) Ontology Anything 저장소, (b) 근거 기반 추출과 출처 표준, (c) 에이전트 기억 시스템의 출처 기록, (d) SHACL로 근거를 요구하는 설계. 4개 모두 결과를 냈다. Perplexity가 인용한 내용은 원본 저장소와 표준 문서를 직접 열어 대조했다. 원본 사본은 별도 아카이브에 보관한다.
 
 ## 1. Ontology Anything은 무엇인가
 
