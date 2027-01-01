@@ -114,5 +114,6 @@ The R4 guards protect the reference engine, not `memory-store`, which scopes eve
 
 ## Design notes
 
-- [design.md](design.md): system design and roadmap (Korean)
+- [design.md](design.md): target architecture and decisions from external feedback (Korean)
+- [roadmap.md](roadmap.md): implementation and validation plan, starting with CSAT Korean question authoring (Korean)
 - [research/ontology-anything.md](research/ontology-anything.md): notes on Ontology Anything and evidence-grounded extraction (Korean)
